@@ -1,0 +1,10 @@
+# Android and Gradle generated files
+**/.gradle/
+**/.kotlin/
+**/build/
+**/local.properties
+
+# Local IDE configuration
+**/.idea/
+.vscode/
+*.iml

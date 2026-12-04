@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Snoopy Store</string>
+    <string name="accessibility_service_name">QuickPeek volume-key test</string>
+    <string name="accessibility_service_description">Detects volume key presses to test a QuickPeek popup. It does not read screen content.</string>
+</resources>
